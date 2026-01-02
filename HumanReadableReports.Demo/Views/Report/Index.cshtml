@@ -1,0 +1,62 @@
+﻿@{
+    ViewBag.Title = "Human Readable Reports - Demo";
+}
+
+<div style="max-width: 800px; margin: 50px auto; font-family: Arial, sans-serif;">
+    <h1>📊 Human Readable Reports Demo</h1>
+    <p style="color: #666; font-size: 16px;">
+        Generate beautiful, business-friendly reports from your data with just a few lines of code.
+    </p>
+
+    <div style="background: #f9f9f9; padding: 30px; border-radius: 8px; margin-top: 30px;">
+        <h2>Sample Reports</h2>
+
+        <div style="margin-bottom: 30px;">
+            <h3>1. Monthly Sales Report</h3>
+            <p>Shows sales data grouped by month with totals and subtotals.</p>
+            <div style="margin-top: 15px;">
+                @Html.ActionLink("📥 Download Excel", "SalesReport", new { format = "excel" }, new { @class = "btn", style = "margin-right: 10px;" })
+                @Html.ActionLink("🌐 Download HTML", "SalesReport", new { format = "html" }, new { @class = "btn", style = "margin-right: 10px;" })
+                @Html.ActionLink("📄 Download CSV", "SalesReport", new { format = "csv" }, new { @class = "btn" })
+            </div>
+        </div>
+
+        <div style="margin-bottom: 30px;">
+            <h3>2. Daily Transaction Report</h3>
+            <p>Demonstrates List&lt;Dictionary&gt; data source with daily grouping.</p>
+            <div style="margin-top: 15px;">
+                @Html.ActionLink("📥 Download Excel", "TransactionReport", new { format = "excel" }, new { @class = "btn", style = "margin-right: 10px;" })
+                @Html.ActionLink("🌐 Download HTML", "TransactionReport", new { format = "html" }, new { @class = "btn", style = "margin-right: 10px;" })
+                @Html.ActionLink("📄 Download CSV", "TransactionReport", new { format = "csv" }, new { @class = "btn" })
+            </div>
+        </div>
+    </div>
+
+    <div style="background: #e8f4f8; padding: 20px; border-radius: 8px; margin-top: 30px;">
+        <h3>💡 Key Features</h3>
+        <ul style="line-height: 2;">
+            <li>✅ Fluent API for readable code</li>
+            <li>✅ Multiple output formats (Excel, HTML, CSV)</li>
+            <li>✅ Smart grouping with subtotals</li>
+            <li>✅ Custom currency formatting</li>
+            <li>✅ "Explain Like I'm Five" summaries</li>
+            <li>✅ Production-ready code quality</li>
+        </ul>
+    </div>
+</div>
+
+<style>
+    .btn {
+        display: inline-block;
+        padding: 10px 20px;
+        background: #4472C4;
+        color: white;
+        text-decoration: none;
+        border-radius: 4px;
+        transition: background 0.3s;
+    }
+
+        .btn:hover {
+            background: #2F5597;
+        }
+</style>

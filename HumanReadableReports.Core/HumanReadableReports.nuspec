@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<package>
+  <metadata>
+    <id>HumanReadableReports</id>
+    <version>1.0.0</version>
+    <title>Human Readable Reports</title>
+    <authors>Rayza Israceswendy</authors>
+    <owners>Rayza Israceswendy</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="expression">MIT</license>
+	<readme>README.md</readme>
+    <projectUrl>https://github.com/rayzaisra/HumanReadableReports</projectUrl>
+    <description>
+      A clean, production-ready report engine for .NET Framework 4.5.2+ that converts SQL result data 
+      into business-friendly Excel, HTML, and CSV reports with human-readable formatting.
+      
+      Features:
+      - Fluent API for defining reports
+      - Support for DataTable and List&lt;Dictionary&lt;string, object&gt;&gt;
+      - Multiple output formats (Excel, HTML, CSV)
+      - Business logic layer for grouping and calculations
+      - Currency formatting with custom rules
+      - "Explain Like I'm Five" report summaries
+      - Clean separation of concerns
+      - Enterprise-ready code quality
+    </description>
+    <summary>Transform SQL results into beautiful, human-readable reports with minimal code.</summary>
+    <releaseNotes>
+      Initial release (v1.0.0):
+      - Core report definition API
+      - Excel, HTML, and CSV renderers
+      - Grouping by date (Day, Month, Year) or value
+      - Currency and number formatting
+      - Subtotals and grand totals
+      - Report explanation feature
+    </releaseNotes>
+    <copyright>Copyright 2024</copyright>
+    <tags>reports excel html csv datatable business formatting epplus</tags>
+    <dependencies>
+      <group targetFramework=".NETFramework4.5.2">
+        <dependency id="EPPlus" version="4.5.3.3" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="bin\Release\HumanReadableReports.core.dll" target="lib\net452" />
+    <file src="bin\Release\HumanReadableReports.core.pdb" target="lib\net452" />
+    <file src="README.md" target="" />
+    <file src="LICENSE.md" target="" />
+  </files>
+</package>
